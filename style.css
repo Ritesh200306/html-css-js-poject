@@ -1,0 +1,146 @@
+:root{
+    --sidebarColor: rgb(55, 98, 55);
+    --hoverColor:rgb(215, 215, 102);
+    --whiteColor:#fff;
+    --blackColor:#222;
+    --darkGreyColor:#a7a7a7;
+    --greyColor:grey;
+    --softGreenColor:#d9f2ee;
+}
+*{
+    margin: 0px;
+    padding:0px;
+    box-sizing: border-box;
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    width: 100%;
+    height: auto;
+    display: flex;
+
+}
+.Sidebar{
+    height: 100%;
+    width:250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 2%;
+    color:var(--whiteColor);
+    background-color: var(--sidebarColor);
+}
+.menus{
+    display: flex;
+    flex-direction: column;
+    
+}
+.menus a ,.logout a{
+    padding: 5% 8%;
+    margin: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-decoration: none;
+    gap: .7rem;
+    color: var(--whiteColor);
+}
+.menus a ion-icon,.logout a ion-icon {
+  font-size: 17px;
+}
+.menus a:hover,.logout a:hover{
+    background-color: var(--hoverColor);
+    border-radius: 30px;
+}
+.menus a,
+.logout a {
+    transition: transform 0.1s ease;
+}
+
+.menus a:active,
+.logout a:active {
+    transform: scale(0.95);
+}
+
+.Main{
+    width: 100%;
+    height:max-content;
+    padding: 2%;
+    margin-left: 250px;
+    background-color: var(--softGreenColor);
+    min-height: 100vh;
+
+}
+.MainNavBar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.Menu-toggle{
+    display: none;
+}
+.search{
+    width: 60%;
+    height: 40px;
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--whiteColor);
+    border-radius: 20px;
+}
+.search input{
+    width: 80%;
+    height: 100%;
+    padding:  0 20px;
+    border: none;
+    border-radius: 20px;
+}
+.search-btn{
+    background-color:rgb(105, 207, 105);
+    color: var(--whiteColor);
+    border: none;
+    border-radius: 20px;
+    width: 100px;
+    cursor: pointer;
+
+}
+.search:hover{
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 12px 35px;
+}
+
+
+.search-btn:active{
+    transform: scale(.95);
+    transition: transform 0.2s ease;
+    background-color: var(--hoverColor);
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    gap:0.5rem;
+}
+.cart, .user{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    padding: 0 10px;
+    background-color: var(--whiteColor);
+    border-radius: 50%;
+    color:var(--sidebarColor);
+    font-size: 20px;
+}
+.cart:hover,.user:hover{
+ box-shadow: rgba(0, 0, 0, 0.3) 0px 12px 35px;
+     
+}
+.cart:active,.user:active{
+    background-color:rgb(178, 212, 178);
+    transform: scale(.95);
+    transition: transform 0.1s ease;
+
+}

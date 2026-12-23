@@ -1,4 +1,4 @@
 # html-css-js-poject
 Online restaurant project
 <br>
-Author-Ritesh Pradhan
+Author-Ritesh Pradhan(odisha)
