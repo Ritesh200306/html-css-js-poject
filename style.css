@@ -21,18 +21,22 @@ body{
     display: flex;
 
 }
-.Sidebar{
-    height: 100%;
-    width:250px;
+.Sidebar {
+    height: 100vh;
+    width: 250px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     position: fixed;
     top: 0;
     left: 0;
-    padding: 2%;
-    color:var(--whiteColor);
+    padding: 20px;
+    color: var(--whiteColor);
     background-color: var(--sidebarColor);
+    overflow-y: auto;
+}
+.Sidebar::-webkit-scrollbar{
+    display: none;
 }
 .menus{
     display: flex;
@@ -65,9 +69,14 @@ body{
 .logout a:active {
     transform: scale(0.95);
 }
+.logout{
+    flex-shrink: 0;
+    margin-top: 50px;
+}
 
 .Main{
-    width: 100%;
+    
+    width: calc(100% - 250px);
     height:max-content;
     padding: 2%;
     margin-left: 250px;
@@ -101,9 +110,10 @@ body{
 .search-btn{
     background-color:rgb(105, 207, 105);
     color: var(--whiteColor);
+    margin: 1px;
     border: none;
     border-radius: 20px;
-    width: 100px;
+    width: 130px;
     cursor: pointer;
 
 }
@@ -143,4 +153,191 @@ body{
     transform: scale(.95);
     transition: transform 0.1s ease;
 
+}
+.highlights{
+    margin: 3% 0;
+    padding: 2%;
+    background-color: rgb(169, 192, 136);
+    border-radius: 8px;
+    width: 100%;
+    min-width: 0;
+
+}
+.main_header{
+    
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+.main_title{
+    font-size: 20px;
+}
+.main_arrow{
+    font-size: 25px;
+}
+.back, .next{
+    cursor :pointer;
+}
+.back:hover, .next:hover{
+    color:rgb(76, 159, 75);
+}
+.back:active, .next:active{
+transform: scale(.90);
+transition: transform 0.1s ease;
+}
+
+.top-orders {
+    width: 100%;
+    display: flex;
+    gap: 1.5rem;
+    padding: 1%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex-wrap: nowrap;
+}
+/* Chrome, Edge, Safari */
+.top-orders::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+.top_buys {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    min-width: 250px;
+    flex-shrink: 0;
+    gap: 1rem;
+    padding: 1%;
+    border-radius: 8px;
+    background-color: rgb(150, 226, 150);
+}
+
+.img {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    object-fit: cover;
+    object-position: center;
+    
+}
+ .description p{
+    font-size: large;
+    font-weight:bold;
+ }
+ .top_buys:hover{
+    background-color: rgb(73, 132, 112);
+     box-shadow: rgba(129, 162, 189, 0.3) 0px 12px 35px 0;
+ }
+
+
+
+
+ .main-filter {
+    margin: 3% 0;
+    padding: 2%;
+    background-color: var(--whiteColor);
+    border-radius: 8px;
+}
+
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.main-title {
+    font-size: 18px;
+}
+
+.main-arrow {
+    font-size: 25px;
+}
+
+.back-menus,
+.next-menus {
+    cursor: pointer;
+}
+
+.back-menus:hover,
+.next-menus:hover {
+    color: green;
+}
+
+.filter-wrapper {
+    display: flex;
+    gap: 1.5rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px 0;
+    flex-wrap: nowrap;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.filter-wrapper::-webkit-scrollbar {
+    display: none;
+}
+.filter-icon i {
+    font-size: 30px;
+    color: var(--sidebarColor);
+}
+.filter-card {
+    min-width: 100px;
+    height: 90px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    background-color: var(--softGreenColor);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filter-icon {
+    font-size: 35px;
+    color: var(--sidebarColor);
+}
+
+.filter-card p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.filter-card:hover {
+    background-color: rgb(150, 226, 150);
+    transform: translateY(+3px);
+}
+
+
+.dishes-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.dish-card {
+    min-width: 0;
+    background-color: var(--softGreenColor);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.dish-card:hover {
+    transform: translateY(-5px);
+}
+
+.dish-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
 }
