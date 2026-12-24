@@ -341,3 +341,12 @@ transition: transform 0.1s ease;
     height: 140px;
     object-fit: cover;
 }
+.dishes-header{
+    margin-bottom: 10px ;
+}
+.dish-bottom button{
+    background-color: aquamarine;
+    border-radius: 5px;
+    font-weight:lighter;
+    cursor: pointer;
+}
